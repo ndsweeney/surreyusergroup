@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our complete collection of blockbuster podcast episodes. Filter by category, search topics, and discover premium technology content.">
+    <meta name="keywords" content="Surrey User Group, podcasts, episodes, technology, development, cloud, AI, security, programming">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="All Podcasts - Surrey User Group">
+    <meta property="og:description" content="Explore our complete collection of blockbuster podcast episodes covering development, cloud, AI, and more.">
+    <meta property="og:image" content="./assets/images/podcasts-og.jpg">
+    <meta property="og:url" content="https://surreyusergroup.github.io/podcasts.html">
+    
+    <title>All Podcasts - Surrey User Group</title>
+    
+    <!-- Favicon and styles -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="preload" href="./css/critical.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="./css/critical.css"></noscript>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/notifications.css">
+    <link rel="stylesheet" href="./css/placeholders.css">
+    
+    <!-- Theme -->
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Surrey User Group Podcasts",
+        "description": "Complete collection of technology podcast episodes",
+        "url": "https://surreyusergroup.github.io/podcasts.html"
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header role="banner" class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <div class="logo placeholder" alt="Surrey User Group Logo"></div>
+                    <div class="brand-text">
+                        <h1 class="site-title">Surrey User Group</h1>
+                        <p class="tagline">Blockbuster Podcast Experience</p>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <nav id="main-navigation" role="navigation" class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="./" class="nav-link">Home</a></li>
+                        <li><a href="./about.html" class="nav-link">About</a></li>
+                        <li><a href="./podcasts.html" class="nav-link active" aria-current="page">Podcasts</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="user-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark/light theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" role="main" class="main-content">
+        
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <div class="header-content">
+                    <h1 id="page-title" class="page-title">All Podcasts</h1>
+                    <p class="page-subtitle">
+                        Explore our complete collection of blockbuster podcast episodes. 
+                        <span id="episode-count">25 episodes</span> and counting.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Filter and Search Controls -->
+        <section class="controls-section" aria-labelledby="controls-title">
+            <div class="container">
+                <h2 id="controls-title" class="sr-only">Podcast filters and search</h2>
+                
+                <div class="controls-wrapper">
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <label for="podcast-search" class="sr-only">Search podcasts</label>
+                        <input type="search" 
+                               id="podcast-search" 
+                               class="search-input"
+                               placeholder="Search episodes, topics, or speakers..."
+                               aria-describedby="search-help">
+                        <button class="search-button" aria-label="Search podcasts">
+                            <span class="search-icon">🔍</span>
+                        </button>
+                        <div id="search-help" class="sr-only">
+                            Search through episode titles, descriptions, and speaker names
+                        </div>
+                    </div>
+                    
+                    <!-- Filter Controls -->
+                    <div class="filters-container">
+                        <div class="filter-group">
+                            <label for="category-filter" class="filter-label">Category</label>
+                            <select id="category-filter" class="filter-select">
+                                <option value="">All Categories</option>
+                                <option value="development">Development</option>
+                                <option value="cloud">Cloud & DevOps</option>
+                                <option value="ai">AI & Machine Learning</option>
+                                <option value="security">Security</option>
+                                <option value="career">Career & Leadership</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="sort-filter" class="filter-label">Sort by</label>
+                            <select id="sort-filter" class="filter-select">
+                                <option value="newest">Newest First</option>
+                                <option value="oldest">Oldest First</option>
+                                <option value="popular">Most Popular</option>
+                                <option value="duration">Duration</option>
+                                <option value="alphabetical">A-Z</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="duration-filter" class="filter-label">Duration</label>
+                            <select id="duration-filter" class="filter-select">
+                                <option value="">Any Duration</option>
+                                <option value="short">Under 30 min</option>
+                                <option value="medium">30-60 min</option>
+                                <option value="long">Over 60 min</option>
+                            </select>
+                        </div>
+                        
+                        <button class="clear-filters" aria-label="Clear all filters">
+                            Clear Filters
+                        </button>
+                    </div>
+                    
+                    <!-- View Toggle -->
+                    <div class="view-controls">
+                        <label class="view-label">View:</label>
+                        <div class="view-toggle" role="radiogroup" aria-label="Choose view type">
+                            <button class="view-button active" 
+                                    data-view="grid" 
+                                    role="radio" 
+                                    aria-checked="true"
+                                    aria-label="Grid view">
+                                <span class="view-icon">⊞</span>
+                            </button>
+                            <button class="view-button" 
+                                    data-view="list" 
+                                    role="radio" 
+                                    aria-checked="false"
+                                    aria-label="List view">
+                                <span class="view-icon">☰</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Active Filters Display -->
+                <div class="active-filters" aria-live="polite">
+                    <!-- Dynamically populated with JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Results Summary -->
+        <section class="results-summary" aria-live="polite">
+            <div class="container">
+                <div class="summary-content">
+                    <p class="results-text">
+                        Showing <span id="results-count">25</span> of <span id="total-count">25</span> episodes
+                    </p>
+                    <div class="loading-indicator" aria-hidden="true">
+                        <span class="spinner"></span>
+                        <span class="loading-text">Filtering episodes...</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Podcast Episodes Grid/List -->
+        <section class="episodes-section" aria-labelledby="episodes-title">
+            <div class="container">
+                <h2 id="episodes-title" class="sr-only">Podcast episodes</h2>
+                
+                <div class="episodes-container" 
+                     role="region" 
+                     aria-label="Podcast episodes list"
+                     data-view="grid">
+                    
+                    <!-- Episode items will be dynamically loaded here -->
+                    <div class="episodes-grid" id="episodes-list">
+                        <!-- Loading skeleton -->
+                        <div class="loading-skeleton" aria-hidden="true">
+                            <div class="skeleton-card">
+                                <div class="skeleton-image"></div>
+                                <div class="skeleton-content">
+                                    <div class="skeleton-title"></div>
+                                    <div class="skeleton-text"></div>
+                                    <div class="skeleton-meta"></div>
+                                </div>
+                            </div>
+                            <!-- Repeat skeleton cards -->
+                            <div class="skeleton-card">
+                                <div class="skeleton-image"></div>
+                                <div class="skeleton-content">
+                                    <div class="skeleton-title"></div>
+                                    <div class="skeleton-text"></div>
+                                    <div class="skeleton-meta"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton-card">
+                                <div class="skeleton-image"></div>
+                                <div class="skeleton-content">
+                                    <div class="skeleton-title"></div>
+                                    <div class="skeleton-text"></div>
+                                    <div class="skeleton-meta"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- No Results Message -->
+                <div class="no-results" style="display: none;" role="status" aria-live="polite">
+                    <div class="no-results-content">
+                        <div class="no-results-icon">🔍</div>
+                        <h3 class="no-results-title">No episodes found</h3>
+                        <p class="no-results-text">
+                            Try adjusting your search terms or filters to find what you're looking for.
+                        </p>
+                        <button class="clear-search-btn">Clear Search</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Pagination -->
+        <section class="pagination-section" aria-labelledby="pagination-title">
+            <div class="container">
+                <h2 id="pagination-title" class="sr-only">Page navigation</h2>
+                
+                <nav class="pagination" role="navigation" aria-label="Podcast episodes pagination">
+                    <div class="pagination-info">
+                        Page <span id="current-page">1</span> of <span id="total-pages">3</span>
+                    </div>
+                    
+                    <div class="pagination-controls">
+                        <button class="pagination-btn prev" 
+                                aria-label="Go to previous page"
+                                disabled>
+                            <span class="btn-icon">←</span>
+                            <span class="btn-text">Previous</span>
+                        </button>
+                        
+                        <div class="page-numbers" role="list">
+                            <button class="page-number active" 
+                                    role="listitem"
+                                    aria-label="Page 1, current page"
+                                    aria-current="page"
+                                    data-page="1">1</button>
+                            <button class="page-number" 
+                                    role="listitem"
+                                    aria-label="Go to page 2"
+                                    data-page="2">2</button>
+                            <button class="page-number" 
+                                    role="listitem"
+                                    aria-label="Go to page 3"
+                                    data-page="3">3</button>
+                        </div>
+                        
+                        <button class="pagination-btn next" 
+                                aria-label="Go to next page">
+                            <span class="btn-text">Next</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </div>
+                    
+                    <div class="pagination-size">
+                        <label for="page-size" class="size-label">Episodes per page:</label>
+                        <select id="page-size" class="size-select">
+                            <option value="9">9</option>
+                            <option value="18" selected>18</option>
+                            <option value="36">36</option>
+                        </select>
+                    </div>
+                </nav>
+            </div>
+        </section>
+        
+        <!-- Categories Quick Access -->
+        <section class="categories-quick-access" aria-labelledby="categories-quick-title">
+            <div class="container">
+                <h2 id="categories-quick-title" class="section-title">Browse by Category</h2>
+                <div class="categories-grid">
+                    <a href="?category=development" class="category-card">
+                        <div class="category-icon">🔧</div>
+                        <h3 class="category-name">Development</h3>
+                        <p class="category-count">12 episodes</p>
+                    </a>
+                    <a href="?category=cloud" class="category-card">
+                        <div class="category-icon">☁️</div>
+                        <h3 class="category-name">Cloud & DevOps</h3>
+                        <p class="category-count">8 episodes</p>
+                    </a>
+                    <a href="?category=ai" class="category-card">
+                        <div class="category-icon">🤖</div>
+                        <h3 class="category-name">AI & Machine Learning</h3>
+                        <p class="category-count">5 episodes</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer role="contentinfo" class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-brand">
+                        <div class="footer-logo logo placeholder" alt="Surrey User Group"></div>
+                        <span class="footer-title">Surrey User Group</span>
+                    </div>
+                    <p class="footer-description">
+                        Your premier destination for blockbuster podcast experiences.
+                    </p>
+                </div>
+                
+                <div class="footer-section links-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./podcasts.html">All Podcasts</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="?category=development">Development</a></li>
+                        <li><a href="?category=cloud">Cloud & DevOps</a></li>
+                        <li><a href="?category=ai">AI & ML</a></li>
+                        <li><a href="?category=security">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2024 Surrey User Group. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="./js/main.js" defer></script>
+    <script src="./js/pagination.js" defer></script>
+    <script>
+        // Theme initialization
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+        
+        // Initialize podcast listing functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // This will be implemented in pagination.js
+            if (window.PodcastListing) {
+                window.podcastListing = new PodcastListing();
+                window.podcastListing.init();
+            }
+        });
+        
+        // Handle URL parameters for direct category/search access
+        (function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const category = urlParams.get('category');
+            const search = urlParams.get('search');
+            
+            if (category) {
+                document.addEventListener('DOMContentLoaded', function() {
+                    const categorySelect = document.getElementById('category-filter');
+                    if (categorySelect) {
+                        categorySelect.value = category;
+                    }
+                });
+            }
+            
+            if (search) {
+                document.addEventListener('DOMContentLoaded', function() {
+                    const searchInput = document.getElementById('podcast-search');
+                    if (searchInput) {
+                        searchInput.value = search;
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

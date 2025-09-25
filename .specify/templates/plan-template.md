@@ -47,7 +47,11 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Static-First Architecture**: ✅/❌ Feature uses only static files, external CDNs for video, client-side payment integration
+**Progressive Enhancement**: ✅/❌ Core functionality works without JavaScript, navigation uses standard HTML
+**Content Organization**: ✅/❌ Structured metadata, consistent pagination, static file generation process
+**Performance-First**: ✅/❌ <3s load times, optimized images, minified assets, no render-blocking dependencies  
+**Mobile-First Design**: ✅/❌ Responsive layouts, 44px+ touch targets, mobile-optimized checkout flows
 
 ## Project Structure
 
@@ -209,4 +213,4 @@ ios/ or android/
 - [ ] Complexity deviations documented
 
 ---
-*Based on Constitution v2.1.1 - See `/memory/constitution.md`*
+*Based on Constitution v1.0.0 - See `/memory/constitution.md`*

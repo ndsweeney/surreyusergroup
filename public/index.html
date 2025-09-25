@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Surrey User Group - Your premier destination for blockbuster podcast experiences. Discover, stream, and enjoy our curated collection of tech talks, interviews, and educational content.">
+    <meta name="keywords" content="Surrey User Group, podcasts, tech talks, blockbuster, streaming, technology, education">
+    <meta name="author" content="Surrey User Group">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Surrey User Group - Blockbuster Podcast Experience">
+    <meta property="og:description" content="Your premier destination for blockbuster podcast experiences. Discover, stream, and enjoy our curated collection.">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+    <meta property="og:url" content="https://surreyusergroup.github.io/">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Surrey User Group - Blockbuster Podcast Experience">
+    <meta name="twitter:description" content="Your premier destination for blockbuster podcast experiences.">
+    <meta name="twitter:image" content="./assets/images/twitter-card.jpg">
+    
+    <title>Surrey User Group - Blockbuster Podcast Experience</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Critical CSS -->
+    <link rel="preload" href="./css/critical.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="./css/critical.css"></noscript>
+    
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/notifications.css">
+    <link rel="stylesheet" href="./css/placeholders.css">
+    
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="./manifest.json">
+    
+    <!-- Theme color -->
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Surrey User Group",
+        "description": "Premier destination for blockbuster podcast experiences",
+        "url": "https://surreyusergroup.github.io/",
+        "logo": "./assets/images/logo.png",
+        "sameAs": [
+            "https://twitter.com/surreyusergroup",
+            "https://linkedin.com/company/surreyusergroup"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header / Navigation -->
+    <header role="banner" class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo and Site Title -->
+                <div class="brand">
+                    <div class="logo placeholder" alt="Surrey User Group Logo"></div>
+                    <div class="brand-text">
+                        <h1 class="site-title">Surrey User Group</h1>
+                        <p class="tagline">Blockbuster Podcast Experience</p>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <!-- Main Navigation -->
+                <nav id="main-navigation" role="navigation" class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="./" class="nav-link active" aria-current="page">Home</a></li>
+                        <li><a href="./about.html" class="nav-link">About</a></li>
+                        <li><a href="./podcasts.html" class="nav-link">Podcasts</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <div class="membership-badge">
+                        <span class="badge-text">Member Since 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" role="main" class="main-content">
+        
+        <!-- Hero Section -->
+        <section class="hero-section placeholder-bg" aria-labelledby="hero-title">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-title" class="hero-title">
+                        Welcome to the <span class="highlight">Blockbuster</span> 
+                        <br>Podcast Experience
+                    </h1>
+                    <p class="hero-subtitle">
+                        Discover premium tech talks, interviews, and educational content 
+                        curated for the modern developer and technology enthusiast.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="./podcasts.html" class="cta-button primary">
+                            <span class="button-text">Explore Podcasts</span>
+                            <span class="button-icon">🎧</span>
+                        </a>
+                        <a href="#featured-episodes" class="cta-button secondary">
+                            <span class="button-text">Watch Featured</span>
+                            <span class="button-icon">▶️</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="25">25</span>
+                            <span class="stat-label">Episodes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="1200">1.2K</span>
+                            <span class="stat-label">Hours Watched</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="500">500+</span>
+                            <span class="stat-label">Members</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Episodes Section -->
+        <section id="featured-episodes" class="featured-section" aria-labelledby="featured-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="featured-title" class="section-title">Featured Episodes</h2>
+                    <p class="section-subtitle">Handpicked content that's trending right now</p>
+                </div>
+                
+                <div class="featured-grid" role="grid" aria-label="Featured podcast episodes">
+                    <!-- Featured Episode 1 -->
+                    <article class="episode-card featured-card" role="gridcell">
+                        <div class="card-media">
+                            <div class="placeholder-image episode-thumbnail placeholder-javascript" 
+                                 role="img"
+                                 aria-label="Modern JavaScript Development episode thumbnail">
+                            </div>
+                            <div class="play-overlay">
+                                <button class="play-button" aria-label="Play Modern JavaScript Development episode">
+                                    <span class="play-icon">▶</span>
+                                </button>
+                            </div>
+                            <div class="episode-badges">
+                                <span class="badge new">New</span>
+                                <span class="badge trending">🔥 Trending</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="episode-title">
+                                <a href="./episodes/modern-javascript-development.html">
+                                    Modern JavaScript Development: ES2024 Features
+                                </a>
+                            </h3>
+                            <p class="episode-description">
+                                Explore the latest JavaScript features and development patterns 
+                                that are shaping modern web development.
+                            </p>
+                            <div class="episode-meta">
+                                <span class="duration">45 min</span>
+                                <span class="views">2.3K views</span>
+                                <span class="date">2 days ago</span>
+                            </div>
+                            <div class="episode-actions">
+                                <button class="action-btn like-btn" aria-label="Like episode">
+                                    <span class="icon">👍</span>
+                                    <span class="count">124</span>
+                                </button>
+                                <button class="action-btn save-btn" aria-label="Save for later">
+                                    <span class="icon">📚</span>
+                                    <span class="text">Save</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Featured Episode 2 -->
+                    <article class="episode-card featured-card" role="gridcell">
+                        <div class="card-media">
+                            <div class="placeholder-image episode-thumbnail placeholder-backend" 
+                                 role="img"
+                                 aria-label="Cloud Architecture Patterns episode thumbnail">
+                            </div>
+                            <div class="play-overlay">
+                                <button class="play-button" aria-label="Play Cloud Architecture Patterns episode">
+                                    <span class="play-icon">▶</span>
+                                </button>
+                            </div>
+                            <div class="episode-badges">
+                                <span class="badge premium">Premium</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="episode-title">
+                                <a href="./episodes/cloud-architecture-patterns.html">
+                                    Cloud Architecture Patterns for Scale
+                                </a>
+                            </h3>
+                            <p class="episode-description">
+                                Deep dive into scalable cloud architecture patterns and 
+                                best practices for enterprise applications.
+                            </p>
+                            <div class="episode-meta">
+                                <span class="duration">52 min</span>
+                                <span class="views">1.8K views</span>
+                                <span class="date">1 week ago</span>
+                            </div>
+                            <div class="episode-actions">
+                                <button class="action-btn like-btn" aria-label="Like episode">
+                                    <span class="icon">👍</span>
+                                    <span class="count">98</span>
+                                </button>
+                                <button class="action-btn save-btn" aria-label="Save for later">
+                                    <span class="icon">📚</span>
+                                    <span class="text">Save</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="section-actions">
+                    <a href="./podcasts.html" class="view-all-btn">
+                        View All Episodes
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Categories Section -->
+        <section class="categories-section" aria-labelledby="categories-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="categories-title" class="section-title">Browse by Category</h2>
+                    <p class="section-subtitle">Find content that matches your interests</p>
+                </div>
+                
+                <div class="categories-grid" role="list" aria-label="Podcast categories">
+                    <div class="category-card" role="listitem">
+                        <div class="category-icon">🔧</div>
+                        <h3 class="category-name">Development</h3>
+                        <p class="category-count">12 episodes</p>
+                        <a href="./podcasts.html?category=development" class="category-link" aria-label="Browse Development episodes">
+                            <span class="sr-only">Browse Development category</span>
+                        </a>
+                    </div>
+                    
+                    <div class="category-card" role="listitem">
+                        <div class="category-icon">☁️</div>
+                        <h3 class="category-name">Cloud & DevOps</h3>
+                        <p class="category-count">8 episodes</p>
+                        <a href="./podcasts.html?category=cloud" class="category-link" aria-label="Browse Cloud & DevOps episodes">
+                            <span class="sr-only">Browse Cloud & DevOps category</span>
+                        </a>
+                    </div>
+                    
+                    <div class="category-card" role="listitem">
+                        <div class="category-icon">🤖</div>
+                        <h3 class="category-name">AI & Machine Learning</h3>
+                        <p class="category-count">5 episodes</p>
+                        <a href="./podcasts.html?category=ai" class="category-link" aria-label="Browse AI & Machine Learning episodes">
+                            <span class="sr-only">Browse AI & Machine Learning category</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Recent Episodes Section -->
+        <section class="recent-section" aria-labelledby="recent-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="recent-title" class="section-title">Recently Added</h2>
+                    <p class="section-subtitle">Fresh content from our latest recordings</p>
+                </div>
+                
+                <div class="episodes-list" role="list" aria-label="Recent episodes">
+                    <!-- Recent Episode 1 -->
+                    <article class="episode-item" role="listitem">
+                        <div class="episode-thumbnail">
+                            <div class="placeholder-image placeholder-react" 
+                                 role="img"
+                                 aria-label="React Performance Optimization">
+                            </div>
+                            <div class="duration-badge">38 min</div>
+                        </div>
+                        <div class="episode-info">
+                            <h3 class="episode-title">
+                                <a href="./episodes/react-performance-optimization.html">
+                                    React Performance Optimization Strategies
+                                </a>
+                            </h3>
+                            <p class="episode-summary">
+                                Learn advanced techniques for optimizing React applications 
+                                and improving user experience.
+                            </p>
+                            <div class="episode-meta">
+                                <span class="author">by Sarah Chen</span>
+                                <span class="separator">•</span>
+                                <span class="date">3 days ago</span>
+                                <span class="separator">•</span>
+                                <span class="views">1.5K views</span>
+                            </div>
+                        </div>
+                        <div class="episode-actions">
+                            <button class="play-btn" aria-label="Play React Performance Optimization episode">
+                                <span class="play-icon">▶</span>
+                            </button>
+                        </div>
+                    </article>
+                    
+                    <!-- Recent Episode 2 -->
+                    <article class="episode-item" role="listitem">
+                        <div class="episode-thumbnail">
+                            <div class="placeholder-image placeholder-security" 
+                                 role="img"
+                                 aria-label="Security Best Practices">
+                            </div>
+                            <div class="duration-badge">42 min</div>
+                        </div>
+                        <div class="episode-info">
+                            <h3 class="episode-title">
+                                <a href="./episodes/security-best-practices.html">
+                                    Security Best Practices for Web Applications
+                                </a>
+                            </h3>
+                            <p class="episode-summary">
+                                Comprehensive guide to securing modern web applications 
+                                against common vulnerabilities.
+                            </p>
+                            <div class="episode-meta">
+                                <span class="author">by Michael Rodriguez</span>
+                                <span class="separator">•</span>
+                                <span class="date">5 days ago</span>
+                                <span class="separator">•</span>
+                                <span class="views">2.1K views</span>
+                            </div>
+                        </div>
+                        <div class="episode-actions">
+                            <button class="play-btn" aria-label="Play Security Best Practices episode">
+                                <span class="play-icon">▶</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="section-actions">
+                    <a href="./podcasts.html" class="view-all-btn">
+                        View All Recent Episodes
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer role="contentinfo" class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-brand">
+                        <div class="footer-logo logo placeholder" alt="Surrey User Group"></div>
+                        <span class="footer-title">Surrey User Group</span>
+                    </div>
+                    <p class="footer-description">
+                        Your premier destination for blockbuster podcast experiences. 
+                        Connecting developers and technology enthusiasts through quality content.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://twitter.com/surreyusergroup" class="social-link" aria-label="Follow us on Twitter">
+                            <span class="social-icon">🐦</span>
+                        </a>
+                        <a href="https://linkedin.com/company/surreyusergroup" class="social-link" aria-label="Connect on LinkedIn">
+                            <span class="social-icon">💼</span>
+                        </a>
+                        <a href="https://github.com/surreyusergroup" class="social-link" aria-label="View our GitHub">
+                            <span class="social-icon">🐱</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section links-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./podcasts.html">All Podcasts</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section categories-section">
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="./podcasts.html?category=development">Development</a></li>
+                        <li><a href="./podcasts.html?category=cloud">Cloud & DevOps</a></li>
+                        <li><a href="./podcasts.html?category=ai">AI & ML</a></li>
+                        <li><a href="./podcasts.html?category=security">Security</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section contact-section">
+                    <h3 class="footer-heading">Stay Connected</h3>
+                    <p class="contact-info">
+                        Get notified about new episodes and events.
+                    </p>
+                    <div class="newsletter-signup">
+                        <form class="newsletter-form" aria-label="Newsletter signup">
+                            <input type="email" 
+                                   placeholder="Enter your email" 
+                                   class="newsletter-input"
+                                   aria-label="Email address"
+                                   required>
+                            <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter">
+                                Subscribe
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2024 Surrey User Group. All rights reserved.</p>
+                </div>
+                <div class="footer-meta">
+                    <a href="./privacy.html">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="./terms.html">Terms of Service</a>
+                    <span class="separator">•</span>
+                    <a href="./accessibility.html">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="./js/main.js" defer></script>
+    <script>
+        // Critical inline script for theme
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful');
+                    })
+                    .catch(function(err) {
+                        console.log('ServiceWorker registration failed');
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

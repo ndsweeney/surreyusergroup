@@ -1,50 +1,56 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report - v1.0.0:
+- Version change: New → 1.0.0 (Initial constitution for static video hosting platform)
+- Added sections: All core principles for static site development
+- Templates requiring updates: ✅ plan-template.md, ✅ spec-template.md, ✅ tasks-template.md verified
+- Follow-up TODOs: None - all placeholders filled
+-->
+
+# Surrey User Group Video Platform Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Static-First Architecture
+All content MUST be served as static files with no server-side processing required. Video hosting relies on external CDN/platforms (YouTube, Vimeo) with embedded players only. E-commerce functionality (popcorn/sweets sales) MUST integrate with external payment processors via client-side JavaScript. No databases, APIs, or dynamic server components allowed in core platform.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+**Rationale**: Ensures maximum performance, minimal hosting costs, easy deployment, and high availability without complex infrastructure management.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Progressive Enhancement
+Base functionality MUST work without JavaScript enabled. Navigation between pages (Home, About, Video, Reviews) MUST function with standard HTML links. Pagination MUST work with URL parameters and page refreshes. JavaScript enhancements (video players, cart functionality, filtering) are layered on top of working HTML foundation.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale**: Guarantees accessibility, SEO compatibility, and graceful degradation across all devices and connection speeds.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Content Organization Standards
+Video content MUST be organized with consistent metadata (title, description, duration, tags, thumbnail). Each video requires associated review/rating data stored in structured format (JSON/YAML). Pagination MUST display consistent number of items per page (12-24 videos recommended). All content updates require regeneration of static files.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale**: Ensures scalable content management, consistent user experience, and maintainable site structure as content library grows.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Performance-First Design
+Page load times MUST remain under 3 seconds on 3G connections. Images MUST use responsive formats with lazy loading. Video thumbnails MUST be optimized and appropriately sized. CSS and JavaScript MUST be minified and concatenated. No external dependencies that block rendering.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+**Rationale**: Critical for user engagement and conversion in e-commerce scenarios, especially for users with limited bandwidth.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Mobile-First Responsive Design
+All layouts MUST be designed mobile-first with progressive enhancement for larger screens. Touch-friendly navigation with minimum 44px touch targets. Video players MUST be responsive and work on mobile devices. Shopping cart functionality MUST be optimized for mobile checkout flows.
+
+**Rationale**: Majority of video consumption and impulse purchases happen on mobile devices.
+
+## Technology Constraints
+
+Static site generators MUST be used (Jekyll, Hugo, Gatsby, Next.js static export, or similar). HTML5 semantic markup MUST be used throughout. CSS Grid/Flexbox MUST be used for layouts, no CSS frameworks that add unnecessary bloat. Video embedding MUST use platform-native players (YouTube iframe, Vimeo player) with proper privacy settings. Payment processing MUST integrate with established providers (Stripe, PayPal) via secure client-side integration.
+
+## Quality Standards
+
+All pages MUST pass HTML5 validation. Lighthouse performance scores MUST exceed 90 for mobile and desktop. All interactive elements MUST be keyboard accessible. Color contrast MUST meet WCAG 2.1 AA standards. Cross-browser testing MUST include Chrome, Firefox, Safari, and Edge latest versions. E-commerce flows MUST be tested on real mobile devices.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and design decisions. All feature specifications MUST demonstrate compliance with static-first architecture. Performance budgets MUST be enforced before deployment. Any dynamic functionality proposals MUST provide clear justification for complexity addition and alternative static solutions evaluation.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All pull requests MUST verify:
+- Static generation compatibility
+- Performance impact assessment  
+- Mobile responsiveness validation
+- Accessibility compliance check
+
+**Version**: 1.0.0 | **Ratified**: 2025-09-23 | **Last Amended**: 2025-09-23

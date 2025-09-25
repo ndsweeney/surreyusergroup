@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PAGE_TITLE}} - Surrey User Group</title>
+    <meta name="description" content="{{PAGE_DESCRIPTION}}">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="/css/main.css" as="style">
+    <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    
+    <!-- Icons and meta -->
+    <link rel="icon" type="image/x-icon" href="/images/branding/favicon.ico">
+    <link rel="apple-touch-icon" href="/images/branding/apple-touch-icon.png">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{PAGE_TITLE}} - Surrey User Group">
+    <meta property="og:description" content="{{PAGE_DESCRIPTION}}">
+    <meta property="og:image" content="/images/branding/og-image.jpg">
+    <meta property="og:url" content="{{PAGE_URL}}">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{PAGE_TITLE}} - Surrey User Group">
+    <meta name="twitter:description" content="{{PAGE_DESCRIPTION}}">
+    <meta name="twitter:image" content="/images/branding/og-image.jpg">
+    
+    <!-- Theme color -->
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="color-scheme" content="dark light">
+    
+    <!-- Accessibility -->
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://www.youtube.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+</head>
+<body class="{{BODY_CLASS}}">
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header with navigation -->
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo and branding -->
+                <div class="site-logo">
+                    <a href="/" aria-label="Surrey User Group - Home">
+                        <img src="/images/branding/logo.svg" alt="Surrey User Group" width="180" height="40">
+                    </a>
+                </div>
+                
+                <!-- Mobile menu toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+                
+                <!-- Primary navigation -->
+                <nav class="primary-navigation" role="navigation" aria-label="Main navigation" id="primary-navigation">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="/" class="nav-link {{HOME_ACTIVE}}" aria-current="{{HOME_CURRENT}}">
+                                <span class="nav-icon">🏠</span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/about.html" class="nav-link {{ABOUT_ACTIVE}}" aria-current="{{ABOUT_CURRENT}}">
+                                <span class="nav-icon">ℹ️</span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/podcasts.html" class="nav-link {{PODCASTS_ACTIVE}}" aria-current="{{PODCASTS_CURRENT}}">
+                                <span class="nav-icon">🎧</span>
+                                <span class="nav-text">Podcasts</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <!-- Theme toggle and user preferences -->
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark/light theme" data-theme-toggle>
+                        <span class="theme-icon theme-icon--light">☀️</span>
+                        <span class="theme-icon theme-icon--dark">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main content area -->
+    <main id="main-content" class="main-content" role="main">
+        {{MAIN_CONTENT}}
+    </main>
+    
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer branding -->
+                <div class="footer-brand">
+                    <img src="/images/branding/logo.svg" alt="Surrey User Group" width="120" height="26">
+                    <p class="footer-tagline">Where Technology Meets Community</p>
+                </div>
+                
+                <!-- Footer navigation -->
+                <nav class="footer-navigation" aria-label="Footer navigation">
+                    <div class="footer-nav-section">
+                        <h3 class="footer-nav-title">Navigation</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="/" class="footer-nav-link">Home</a></li>
+                            <li><a href="/about.html" class="footer-nav-link">About</a></li>
+                            <li><a href="/podcasts.html" class="footer-nav-link">Podcasts</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-nav-section">
+                        <h3 class="footer-nav-title">Community</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="https://github.com/surreyusergroup" class="footer-nav-link" rel="noopener" target="_blank">GitHub</a></li>
+                            <li><a href="https://twitter.com/surreyusergroup" class="footer-nav-link" rel="noopener" target="_blank">Twitter</a></li>
+                            <li><a href="https://discord.gg/surreyusergroup" class="footer-nav-link" rel="noopener" target="_blank">Discord</a></li>
+                            <li><a href="https://meetup.com/surreyusergroup" class="footer-nav-link" rel="noopener" target="_blank">Meetup</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-nav-section">
+                        <h3 class="footer-nav-title">Legal</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="/privacy.html" class="footer-nav-link">Privacy Policy</a></li>
+                            <li><a href="/terms.html" class="footer-nav-link">Terms of Service</a></li>
+                            <li><a href="/contact.html" class="footer-nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                
+                <!-- Copyright and credits -->
+                <div class="footer-bottom">
+                    <p class="copyright">
+                        &copy; 2025 Surrey User Group. All rights reserved.
+                    </p>
+                    <p class="credits">
+                        Made with ❤️ by the Surrey tech community
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript files - loaded at the end for performance -->
+    <script src="/js/main.js" defer></script>
+    <script src="/js/pagination.js" defer></script>
+    <script src="/js/video-player.js" defer></script>
+    
+    <!-- Service worker registration (when enabled) -->
+    <script>
+        // Service worker registration will be added in advanced features phase
+        if ('serviceWorker' in navigator && window.location.hostname !== 'localhost') {
+            // navigator.serviceWorker.register('/sw.js');
+        }
+    </script>
+</body>
+</html>
