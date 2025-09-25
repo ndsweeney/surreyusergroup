@@ -1,0 +1,355 @@
+/*
+ * Surrey User Group - Placeholder Images
+ * CSS-generated placeholder images for better visual presentation
+ */
+
+/* Placeholder Image Base */
+.placeholder-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff6b35, #ff8e55);
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.placeholder-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.2), 
+        transparent);
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* Episode Thumbnails */
+.episode-thumbnail.placeholder {
+    aspect-ratio: 16/9;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff8e55 100%);
+    position: relative;
+}
+
+.episode-thumbnail.placeholder::after {
+    content: '▶';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* JavaScript Theme */
+.placeholder-js {
+    background: linear-gradient(135deg, #f7df1e 0%, #f0db4f 100%);
+    color: #333;
+}
+
+.placeholder-js::after {
+    content: 'JS';
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* CSS Theme */
+.placeholder-css {
+    background: linear-gradient(135deg, #1572B6 0%, #33A9DC 100%);
+    color: white;
+}
+
+.placeholder-css::after {
+    content: 'CSS';
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* React Theme */
+.placeholder-react {
+    background: linear-gradient(135deg, #61DAFB 0%, #21D4FD 100%);
+    color: #333;
+}
+
+.placeholder-react::after {
+    content: '⚛️';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* Backend Theme */
+.placeholder-backend {
+    background: linear-gradient(135deg, #68217A 0%, #9D50BB 100%);
+    color: white;
+}
+
+.placeholder-backend::after {
+    content: '🖥️';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* TypeScript Theme */
+.placeholder-typescript {
+    background: linear-gradient(135deg, #3178C6 0%, #007ACC 100%);
+    color: white;
+}
+
+.placeholder-typescript::after {
+    content: 'TS';
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Performance Theme */
+.placeholder-performance {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+    color: white;
+}
+
+.placeholder-performance::after {
+    content: '⚡';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* Testing Theme */
+.placeholder-testing {
+    background: linear-gradient(135deg, #C21325 0%, #ED1C24 100%);
+    color: white;
+}
+
+.placeholder-testing::after {
+    content: '🧪';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* DevOps Theme */
+.placeholder-devops {
+    background: linear-gradient(135deg, #326CE5 0%, #4285F4 100%);
+    color: white;
+}
+
+.placeholder-devops::after {
+    content: '🚀';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* Security Theme */
+.placeholder-security {
+    background: linear-gradient(135deg, #2F2F2F 0%, #434343 100%);
+    color: white;
+}
+
+.placeholder-security::after {
+    content: '🔒';
+    position: absolute;
+    font-size: 2rem;
+}
+
+/* Team Member Photos */
+.member-photo.placeholder {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: relative;
+}
+
+.member-photo.placeholder::after {
+    content: '👤';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    opacity: 0.7;
+}
+
+/* Logo Placeholder */
+.logo.placeholder {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff8e55 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.logo.placeholder::after {
+    content: 'S';
+}
+
+/* Footer Logo */
+.footer-logo.logo.placeholder {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+}
+
+/* Hero Background */
+.hero.placeholder-bg {
+    background: linear-gradient(135deg, 
+        rgba(255, 107, 53, 0.9) 0%, 
+        rgba(255, 142, 85, 0.8) 50%,
+        rgba(102, 126, 234, 0.9) 100%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Story Section Background */
+.story-image.placeholder {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 3rem;
+    min-height: 300px;
+}
+
+.story-image.placeholder::after {
+    content: '📖';
+}
+
+/* Related Episode Thumbnails */
+.related-thumbnail.placeholder {
+    background: linear-gradient(135deg, #ff6b35 0%, #ff8e55 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+.related-thumbnail.placeholder::after {
+    content: '▶️';
+    font-size: 0.8rem;
+}
+
+/* Duration Badge on Placeholders */
+.episode-thumbnail.placeholder {
+    position: relative;
+}
+
+.episode-item .episode-thumbnail .placeholder::after {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: normal;
+    content: attr(data-duration);
+}
+
+/* Hover Effects for Placeholders */
+.placeholder-image:hover::before {
+    animation-duration: 1s;
+}
+
+.episode-thumbnail.placeholder:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.member-photo.placeholder:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Avatar Sizes */
+.avatar-placeholder {
+    width: 40px;
+    height: 40px;
+}
+
+.host-avatar.placeholder-image {
+    width: 60px;
+    height: 60px;
+}
+
+.member-photo.placeholder-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+/* User Avatar Placeholder */
+.placeholder-user {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.placeholder-user::after {
+    content: '👤';
+    font-size: 1.2em;
+}
+
+/* Video Placeholder */
+.video-placeholder {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.episode-video-poster {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-button-large {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.play-button-large:hover {
+    background: rgba(255, 255, 255, 1);
+    transform: scale(1.1);
+}

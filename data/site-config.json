@@ -1,0 +1,152 @@
+{
+  "site": {
+    "name": "Surrey User Group Video Platform",
+    "description": "Your premium destination for tech podcasts and developer content",
+    "tagline": "Where Technology Meets Community",
+    "logo": "/images/branding/logo.svg",
+    "favicon": "/images/branding/favicon.ico",
+    "pagination": {
+      "defaultItemsPerPage": 24,
+      "maxItemsPerPage": 48,
+      "minItemsPerPage": 12
+    },
+    "categories": [
+      "Technology",
+      "Architecture", 
+      "Python",
+      "DevOps",
+      "Mobile",
+      "Security",
+      "Career",
+      "Best Practices",
+      "Emerging Tech",
+      "Interview"
+    ],
+    "sortOptions": [
+      {
+        "value": "date",
+        "label": "Newest First"
+      },
+      {
+        "value": "date-asc",
+        "label": "Oldest First"
+      },
+      {
+        "value": "title",
+        "label": "Title A-Z"
+      },
+      {
+        "value": "title-desc",
+        "label": "Title Z-A"
+      },
+      {
+        "value": "rating",
+        "label": "Highest Rated"
+      },
+      {
+        "value": "views",
+        "label": "Most Popular"
+      },
+      {
+        "value": "duration",
+        "label": "Shortest First"
+      },
+      {
+        "value": "duration-desc", 
+        "label": "Longest First"
+      }
+    ],
+    "theme": {
+      "default": "dark",
+      "options": ["dark", "light", "auto"]
+    },
+    "features": {
+      "gamification": true,
+      "socialProof": true,
+      "viewingHistory": true,
+      "bookmarks": true,
+      "recommendations": true,
+      "offlineMode": false
+    },
+    "performance": {
+      "lazyLoading": true,
+      "imageOptimization": true,
+      "criticalCSS": true,
+      "preloadFonts": true,
+      "serviceWorker": false
+    },
+    "accessibility": {
+      "highContrast": true,
+      "reducedMotion": true,
+      "screenReaderOptimized": true,
+      "keyboardNavigation": true
+    },
+    "social": {
+      "twitter": "https://twitter.com/surreyusergroup",
+      "github": "https://github.com/surreyusergroup",
+      "linkedin": "https://linkedin.com/company/surreyusergroup",
+      "discord": "https://discord.gg/surreyusergroup"
+    },
+    "contact": {
+      "email": "hello@surreyusergroup.com",
+      "website": "https://surreyusergroup.com",
+      "meetup": "https://meetup.com/surreyusergroup"
+    },
+    "branding": {
+      "primaryColor": "#1a1a2e",
+      "secondaryColor": "#16213e", 
+      "accentColor": "#0f3460",
+      "highlightColor": "#e94560",
+      "goldAccent": "#f4d03f",
+      "textPrimary": "#ffffff",
+      "textSecondary": "#b0b3b8",
+      "backgroundPrimary": "#0f0f1a",
+      "backgroundSecondary": "#1a1a2e"
+    },
+    "navigation": {
+      "primary": [
+        {
+          "label": "Home",
+          "url": "/",
+          "icon": "home"
+        },
+        {
+          "label": "About", 
+          "url": "/about.html",
+          "icon": "info"
+        },
+        {
+          "label": "Podcasts",
+          "url": "/podcasts.html", 
+          "icon": "play"
+        }
+      ],
+      "footer": [
+        {
+          "label": "Privacy Policy",
+          "url": "/privacy.html"
+        },
+        {
+          "label": "Terms of Service", 
+          "url": "/terms.html"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact.html"
+        }
+      ]
+    },
+    "seo": {
+      "defaultTitle": "Surrey User Group - Premium Tech Podcasts",
+      "defaultDescription": "Discover the latest in technology through our curated collection of expert-led podcasts covering development, architecture, career growth, and emerging trends.",
+      "keywords": "technology podcasts, software development, programming, tech talks, Surrey, user group, developer community",
+      "ogImage": "/images/branding/og-image.jpg",
+      "twitterCard": "summary_large_image"
+    },
+    "analytics": {
+      "enabled": false,
+      "trackingId": "",
+      "cookieConsent": false
+    }
+  }
+}

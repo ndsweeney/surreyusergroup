@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern JavaScript Development: ES2024 Features - Explore the latest JavaScript features and development patterns shaping modern web development.">
+    <meta name="keywords" content="JavaScript, ES2024, modern development, web development, programming, Surrey User Group">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="video.episode">
+    <meta property="og:title" content="Modern JavaScript Development: ES2024 Features">
+    <meta property="og:description" content="Explore the latest JavaScript features and development patterns that are shaping modern web development.">
+    <meta property="og:image" content="./assets/images/episodes/modern-javascript.jpg">
+    <meta property="og:url" content="https://surreyusergroup.github.io/episodes/modern-javascript-development.html">
+    <meta property="og:video:duration" content="2700">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="player">
+    <meta name="twitter:title" content="Modern JavaScript Development: ES2024 Features">
+    <meta name="twitter:description" content="Latest JavaScript features and development patterns">
+    <meta name="twitter:image" content="./assets/images/episodes/modern-javascript.jpg">
+    
+    <title>Modern JavaScript Development: ES2024 Features - Surrey User Group</title>
+    
+    <!-- Favicon and styles -->
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <link rel="preload" href="../css/critical.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="../css/critical.css"></noscript>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/episode.css">
+    <link rel="stylesheet" href="../css/notifications.css">
+    <link rel="stylesheet" href="../css/placeholders.css">
+    
+    <!-- Theme -->
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Modern JavaScript Development: ES2024 Features",
+        "description": "Explore the latest JavaScript features and development patterns that are shaping modern web development.",
+        "thumbnailUrl": "../assets/images/episodes/modern-javascript.jpg",
+        "uploadDate": "2024-09-22T10:00:00Z",
+        "duration": "PT45M",
+        "contentUrl": "../assets/videos/modern-javascript-development.mp4",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Surrey User Group",
+            "url": "https://surreyusergroup.github.io/"
+        },
+        "creator": {
+            "@type": "Person",
+            "name": "Sarah Chen"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header role="banner" class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <div class="logo placeholder" alt="Surrey User Group Logo"></div>
+                    <div class="brand-text">
+                        <h1 class="site-title">Surrey User Group</h1>
+                        <p class="tagline">Blockbuster Podcast Experience</p>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <nav id="main-navigation" role="navigation" class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="../" class="nav-link">Home</a></li>
+                        <li><a href="../about.html" class="nav-link">About</a></li>
+                        <li><a href="../podcasts.html" class="nav-link">Podcasts</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="user-actions">
+                    <button class="theme-toggle" aria-label="Toggle dark/light theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" role="main" class="main-content episode-page">
+        
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb-list">
+                    <li class="breadcrumb-item">
+                        <a href="../">Home</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="../podcasts.html">Podcasts</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="../podcasts.html?category=development">Development</a>
+                    </li>
+                    <li class="breadcrumb-item" aria-current="page">
+                        Modern JavaScript Development
+                    </li>
+                </ol>
+            </div>
+        </nav>
+        
+        <!-- Episode Header -->
+        <section class="episode-header" aria-labelledby="episode-title">
+            <div class="container">
+                <div class="header-content">
+                    <div class="episode-meta">
+                        <span class="episode-category">Development</span>
+                        <span class="episode-date">September 22, 2024</span>
+                        <span class="episode-duration">45 minutes</span>
+                    </div>
+                    
+                    <h1 id="episode-title" class="episode-title">
+                        Modern JavaScript Development: ES2024 Features
+                    </h1>
+                    
+                    <p class="episode-description">
+                        Explore the latest JavaScript features and development patterns that are 
+                        shaping modern web development. From enhanced async operations to new 
+                        syntax improvements, discover what ES2024 brings to your toolkit.
+                    </p>
+                    
+                    <div class="episode-badges">
+                        <span class="badge new">New</span>
+                        <span class="badge trending">🔥 Trending</span>
+                        <span class="badge premium">Premium Content</span>
+                    </div>
+                    
+                    <div class="episode-stats">
+                        <div class="stat">
+                            <span class="stat-icon">👁️</span>
+                            <span class="stat-value">2,341</span>
+                            <span class="stat-label">Views</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-icon">👍</span>
+                            <span class="stat-value">124</span>
+                            <span class="stat-label">Likes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-icon">💬</span>
+                            <span class="stat-value">18</span>
+                            <span class="stat-label">Comments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Video Player Section -->
+        <section class="video-player-section" aria-labelledby="player-title">
+            <div class="container">
+                <h2 id="player-title" class="sr-only">Episode video player</h2>
+                
+                <div class="player-container">
+                    <div class="video-wrapper">
+                        <div class="video-placeholder">
+                            <div class="placeholder-image episode-video-poster placeholder-javascript"
+                                 role="img"
+                                 aria-label="Modern JavaScript Development episode video thumbnail">
+                                <div class="play-button-large">
+                                    <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <video class="episode-video" 
+                               controls 
+                               preload="metadata"
+                               width="1280" 
+                               height="720"
+                               style="display: none;"
+                               aria-describedby="video-description">
+                            <source src="../assets/videos/modern-javascript-development.mp4" type="video/mp4">
+                            <source src="../assets/videos/modern-javascript-development.webm" type="video/webm">
+                            
+                            <!-- Captions/Subtitles -->
+                            <track kind="captions" 
+                                   src="../assets/captions/modern-javascript-development.vtt" 
+                                   srclang="en" 
+                                   label="English captions"
+                                   default>
+                            <track kind="descriptions" 
+                                   src="../assets/descriptions/modern-javascript-development.vtt" 
+                                   srclang="en" 
+                                   label="Audio descriptions">
+                            
+                            <!-- Fallback for browsers without video support -->
+                            <p>Your browser doesn't support HTML5 video. 
+                               <a href="../assets/videos/modern-javascript-development.mp4">Download the video</a> instead.</p>
+                        </video>
+                        
+                        <div class="video-overlay" style="display: none;">
+                            <button class="play-button" aria-label="Play video">
+                                <span class="play-icon">▶</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Video Controls Enhancement -->
+                    <div class="custom-controls">
+                        <div class="control-group playback">
+                            <button class="control-btn play-pause" aria-label="Play/Pause">
+                                <span class="icon">▶</span>
+                            </button>
+                            <div class="time-display">
+                                <span class="current-time">0:00</span>
+                                <span class="separator">/</span>
+                                <span class="total-time">45:00</span>
+                            </div>
+                        </div>
+                        
+                        <div class="control-group progress">
+                            <input type="range" 
+                                   class="progress-bar" 
+                                   min="0" 
+                                   max="100" 
+                                   value="0"
+                                   aria-label="Video progress">
+                        </div>
+                        
+                        <div class="control-group settings">
+                            <button class="control-btn speed" aria-label="Playback speed" title="Playback speed">
+                                <span class="speed-text">1x</span>
+                            </button>
+                            <button class="control-btn captions" aria-label="Toggle captions" title="Captions">
+                                <span class="icon">CC</span>
+                            </button>
+                            <button class="control-btn quality" aria-label="Video quality" title="Quality">
+                                <span class="icon">HD</span>
+                            </button>
+                            <button class="control-btn fullscreen" aria-label="Toggle fullscreen" title="Fullscreen">
+                                <span class="icon">⛶</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="video-description" class="sr-only">
+                    Video episode covering Modern JavaScript Development and ES2024 features, 
+                    presented by Sarah Chen from Surrey User Group.
+                </div>
+            </div>
+        </section>
+        
+        <!-- Episode Actions -->
+        <section class="episode-actions" aria-labelledby="actions-title">
+            <div class="container">
+                <h2 id="actions-title" class="sr-only">Episode actions</h2>
+                
+                <div class="actions-bar">
+                    <div class="action-group primary-actions">
+                        <button class="action-btn like-btn" aria-label="Like this episode" data-likes="124">
+                            <span class="btn-icon">👍</span>
+                            <span class="btn-text">Like</span>
+                            <span class="btn-count">124</span>
+                        </button>
+                        
+                        <button class="action-btn save-btn" aria-label="Save for later">
+                            <span class="btn-icon">📚</span>
+                            <span class="btn-text">Save</span>
+                        </button>
+                        
+                        <button class="action-btn share-btn" aria-label="Share episode">
+                            <span class="btn-icon">📤</span>
+                            <span class="btn-text">Share</span>
+                        </button>
+                        
+                        <button class="action-btn download-btn" aria-label="Download episode">
+                            <span class="btn-icon">⬇️</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                    
+                    <div class="action-group secondary-actions">
+                        <button class="action-btn report-btn" aria-label="Report issue">
+                            <span class="btn-icon">⚠️</span>
+                            <span class="btn-text">Report</span>
+                        </button>
+                        
+                        <div class="rating-widget">
+                            <span class="rating-label">Rate:</span>
+                            <div class="stars" role="radiogroup" aria-label="Episode rating">
+                                <button class="star" role="radio" aria-label="1 star" data-rating="1">⭐</button>
+                                <button class="star" role="radio" aria-label="2 stars" data-rating="2">⭐</button>
+                                <button class="star" role="radio" aria-label="3 stars" data-rating="3">⭐</button>
+                                <button class="star" role="radio" aria-label="4 stars" data-rating="4">⭐</button>
+                                <button class="star active" role="radio" aria-label="5 stars" data-rating="5" aria-checked="true">⭐</button>
+                            </div>
+                            <span class="rating-average">(4.8/5)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Episode Content -->
+        <section class="episode-content" aria-labelledby="content-title">
+            <div class="container">
+                <div class="content-layout">
+                    
+                    <!-- Main Content -->
+                    <div class="main-content-area">
+                        
+                        <!-- Episode Description -->
+                        <article class="episode-details">
+                            <h2 id="content-title" class="section-title">About This Episode</h2>
+                            
+                            <div class="episode-summary">
+                                <p>
+                                    JavaScript continues to evolve at a rapid pace, and ES2024 brings exciting 
+                                    new features that will transform how we write modern web applications. 
+                                    In this comprehensive episode, we dive deep into the most impactful 
+                                    additions to the JavaScript specification.
+                                </p>
+                                
+                                <p>
+                                    Join Sarah Chen, our expert JavaScript developer, as she walks through 
+                                    practical examples and real-world use cases for each new feature. 
+                                    Whether you're a seasoned developer or just getting started with modern 
+                                    JavaScript, this episode will give you the knowledge you need to 
+                                    leverage these powerful new tools.
+                                </p>
+                            </div>
+                            
+                            <!-- Key Topics -->
+                            <div class="key-topics">
+                                <h3 class="topics-title">What You'll Learn</h3>
+                                <ul class="topics-list">
+                                    <li>New async/await patterns and improvements</li>
+                                    <li>Enhanced array and object manipulation methods</li>
+                                    <li>Pattern matching and destructuring enhancements</li>
+                                    <li>Performance optimizations and best practices</li>
+                                    <li>Migration strategies from legacy code</li>
+                                    <li>Real-world implementation examples</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Code Examples -->
+                            <div class="code-examples">
+                                <h3 class="examples-title">Featured Code Examples</h3>
+                                
+                                <div class="code-snippet">
+                                    <div class="code-header">
+                                        <span class="code-lang">JavaScript</span>
+                                        <button class="copy-btn" aria-label="Copy code">📋</button>
+                                    </div>
+                                    <pre><code>// New Array.fromAsync() method
+const asyncIterable = (async function* () {
+  yield Promise.resolve(1);
+  yield Promise.resolve(2);
+  yield Promise.resolve(3);
+})();
+
+const result = await Array.fromAsync(asyncIterable);
+console.log(result); // [1, 2, 3]</code></pre>
+                                </div>
+                                
+                                <div class="code-snippet">
+                                    <div class="code-header">
+                                        <span class="code-lang">JavaScript</span>
+                                        <button class="copy-btn" aria-label="Copy code">📋</button>
+                                    </div>
+                                    <pre><code>// Enhanced Object.groupBy()
+const inventory = [
+  { type: 'fruit', name: 'apple' },
+  { type: 'vegetable', name: 'carrot' },
+  { type: 'fruit', name: 'banana' },
+];
+
+const grouped = Object.groupBy(inventory, item => item.type);
+// { fruit: [...], vegetable: [...] }</code></pre>
+                                </div>
+                            </div>
+                            
+                            <!-- Resources -->
+                            <div class="episode-resources">
+                                <h3 class="resources-title">Resources & Links</h3>
+                                <ul class="resources-list">
+                                    <li><a href="https://tc39.es/ecma262/" target="_blank" rel="noopener">ECMAScript 2024 Specification</a></li>
+                                    <li><a href="https://github.com/tc39/proposals" target="_blank" rel="noopener">TC39 Proposals Repository</a></li>
+                                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">MDN JavaScript Reference</a></li>
+                                    <li><a href="../assets/downloads/es2024-cheatsheet.pdf" download>ES2024 Features Cheat Sheet (PDF)</a></li>
+                                </ul>
+                            </div>
+                        </article>
+                        
+                        <!-- Transcript -->
+                        <section class="transcript-section" aria-labelledby="transcript-title">
+                            <h2 id="transcript-title" class="section-title">Episode Transcript</h2>
+                            
+                            <div class="transcript-controls">
+                                <button class="transcript-toggle" aria-expanded="true" aria-controls="transcript-content">
+                                    <span class="toggle-icon">📄</span>
+                                    <span class="toggle-text">Hide Transcript</span>
+                                </button>
+                                <button class="search-transcript" aria-label="Search transcript">
+                                    <span class="search-icon">🔍</span>
+                                    <span class="search-text">Search</span>
+                                </button>
+                            </div>
+                            
+                            <div id="transcript-content" class="transcript-content">
+                                <div class="transcript-search" style="display: none;">
+                                    <input type="search" 
+                                           class="transcript-search-input" 
+                                           placeholder="Search transcript..."
+                                           aria-label="Search transcript">
+                                </div>
+                                
+                                <div class="transcript-text">
+                                    <div class="transcript-line" data-time="0">
+                                        <span class="timestamp">[00:00]</span>
+                                        <span class="speaker">Sarah Chen:</span>
+                                        <span class="text">Welcome to Surrey User Group! I'm Sarah Chen, and today we're diving into the exciting world of ES2024 features.</span>
+                                    </div>
+                                    
+                                    <div class="transcript-line" data-time="8">
+                                        <span class="timestamp">[00:08]</span>
+                                        <span class="speaker">Sarah Chen:</span>
+                                        <span class="text">JavaScript has come a long way since its early days, and the 2024 specification introduces some game-changing features that will revolutionize how we write modern applications.</span>
+                                    </div>
+                                    
+                                    <div class="transcript-line" data-time="20">
+                                        <span class="timestamp">[00:20]</span>
+                                        <span class="speaker">Sarah Chen:</span>
+                                        <span class="text">Let's start with one of my favorites: the new Array.fromAsync() method. This powerful addition makes working with asynchronous iterables much more intuitive...</span>
+                                    </div>
+                                    
+                                    <!-- More transcript lines would continue here -->
+                                    <div class="transcript-more">
+                                        <button class="load-more-transcript">Load Full Transcript</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        
+                        <!-- Comments Section -->
+                        <section class="comments-section" aria-labelledby="comments-title">
+                            <h2 id="comments-title" class="section-title">
+                                Discussion 
+                                <span class="comments-count">(18 comments)</span>
+                            </h2>
+                            
+                            <div class="comment-form">
+                                <form class="add-comment" aria-label="Add a comment">
+                                    <div class="comment-avatar">
+                                        <div class="placeholder-image avatar-placeholder placeholder-user" 
+                                             role="img"
+                                             aria-label="Your avatar">
+                                        </div>
+                                    </div>
+                                    <div class="comment-input">
+                                        <textarea placeholder="Share your thoughts about this episode..." 
+                                                  aria-label="Write a comment"
+                                                  rows="3"></textarea>
+                                        <div class="comment-actions">
+                                            <button type="submit" class="submit-comment">Post Comment</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            
+                            <div class="comments-list">
+                                <!-- Sample comments -->
+                                <article class="comment">
+                                    <div class="comment-avatar">
+                                        <div class="placeholder-image avatar-placeholder placeholder-user" 
+                                             role="img"
+                                             aria-label="Alex Thompson avatar">
+                                        </div>
+                                    </div>
+                                    <div class="comment-content">
+                                        <div class="comment-header">
+                                            <span class="comment-author">Alex Thompson</span>
+                                            <span class="comment-date">2 days ago</span>
+                                        </div>
+                                        <div class="comment-text">
+                                            Excellent explanation of Array.fromAsync()! I've been waiting for this feature. The examples really help clarify the use cases.
+                                        </div>
+                                        <div class="comment-actions">
+                                            <button class="comment-like" aria-label="Like comment">
+                                                👍 <span class="like-count">5</span>
+                                            </button>
+                                            <button class="comment-reply" aria-label="Reply to comment">Reply</button>
+                                        </div>
+                                    </div>
+                                </article>
+                                
+                                <article class="comment">
+                                    <div class="comment-avatar">
+                                        <div class="placeholder-image avatar-placeholder placeholder-user" 
+                                             role="img"
+                                             aria-label="Maria Garcia avatar">
+                                        </div>
+                                    </div>
+                                    <div class="comment-content">
+                                        <div class="comment-header">
+                                            <span class="comment-author">Maria Garcia</span>
+                                            <span class="comment-date">1 day ago</span>
+                                        </div>
+                                        <div class="comment-text">
+                                            Great content as always! Quick question: are these ES2024 features already supported in Node.js LTS?
+                                        </div>
+                                        <div class="comment-actions">
+                                            <button class="comment-like" aria-label="Like comment">
+                                                👍 <span class="like-count">3</span>
+                                            </button>
+                                            <button class="comment-reply" aria-label="Reply to comment">Reply</button>
+                                        </div>
+                                        
+                                        <!-- Reply -->
+                                        <div class="comment-replies">
+                                            <article class="comment reply">
+                                                <div class="comment-avatar">
+                                                    <div class="placeholder-image avatar-placeholder placeholder-user" 
+                                                         role="img"
+                                                         aria-label="Sarah Chen avatar">
+                                                    </div>
+                                                </div>
+                                                <div class="comment-content">
+                                                    <div class="comment-header">
+                                                        <span class="comment-author">Sarah Chen</span>
+                                                        <span class="author-badge">Author</span>
+                                                        <span class="comment-date">1 day ago</span>
+                                                    </div>
+                                                    <div class="comment-text">
+                                                        @Maria Garcia Great question! Node.js 22+ supports most of these features. Check the compatibility table in the episode resources.
+                                                    </div>
+                                                </div>
+                                            </article>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            
+                            <div class="load-more-comments">
+                                <button class="load-more-btn">Load More Comments</button>
+                            </div>
+                        </section>
+                        
+                    </div>
+                    
+                    <!-- Sidebar -->
+                    <aside class="sidebar" aria-labelledby="sidebar-title">
+                        <h2 id="sidebar-title" class="sr-only">Episode sidebar</h2>
+                        
+                        <!-- Episode Info -->
+                        <div class="sidebar-section episode-info">
+                            <h3 class="sidebar-heading">Episode Details</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="info-label">Duration</span>
+                                    <span class="info-value">45 minutes</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Released</span>
+                                    <span class="info-value">Sept 22, 2024</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Category</span>
+                                    <span class="info-value">Development</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Level</span>
+                                    <span class="info-value">Intermediate</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Language</span>
+                                    <span class="info-value">English</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Format</span>
+                                    <span class="info-value">Video + Audio</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Host Information -->
+                        <div class="sidebar-section host-info">
+                            <h3 class="sidebar-heading">Hosted by</h3>
+                            <div class="host-card">
+                                <div class="placeholder-image host-avatar placeholder-user" 
+                                     role="img"
+                                     aria-label="Sarah Chen host photo">
+                                </div>
+                                <div class="host-details">
+                                    <h4 class="host-name">Sarah Chen</h4>
+                                    <p class="host-title">Lead Developer</p>
+                                    <p class="host-bio">Full-stack developer with 10+ years experience in modern web technologies.</p>
+                                    <div class="host-social">
+                                        <a href="#" aria-label="Sarah's Twitter">🐦</a>
+                                        <a href="#" aria-label="Sarah's LinkedIn">💼</a>
+                                        <a href="#" aria-label="Sarah's GitHub">🐱</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tags -->
+                        <div class="sidebar-section episode-tags">
+                            <h3 class="sidebar-heading">Tags</h3>
+                            <div class="tags-cloud">
+                                <a href="../podcasts.html?tag=javascript" class="tag">JavaScript</a>
+                                <a href="../podcasts.html?tag=es2024" class="tag">ES2024</a>
+                                <a href="../podcasts.html?tag=async" class="tag">Async/Await</a>
+                                <a href="../podcasts.html?tag=arrays" class="tag">Arrays</a>
+                                <a href="../podcasts.html?tag=modern-development" class="tag">Modern Development</a>
+                                <a href="../podcasts.html?tag=web-development" class="tag">Web Development</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Related Episodes -->
+                        <div class="sidebar-section related-episodes">
+                            <h3 class="sidebar-heading">Related Episodes</h3>
+                            <div class="related-list">
+                                <article class="related-episode">
+                                    <div class="related-thumbnail placeholder placeholder-react" 
+                                         alt="React Performance"></div>
+                                    <div class="related-info">
+                                        <h4 class="related-title">
+                                            <a href="./react-performance-optimization.html">
+                                                React Performance Optimization
+                                            </a>
+                                        </h4>
+                                        <div class="related-meta">
+                                            <span class="duration">38 min</span>
+                                            <span class="views">1.5K views</span>
+                                        </div>
+                                    </div>
+                                </article>
+                                
+                                <article class="related-episode">
+                                    <div class="related-thumbnail placeholder placeholder-devops" 
+                                         alt="Cloud Architecture"></div>
+                                    <div class="related-info">
+                                        <h4 class="related-title">
+                                            <a href="./cloud-architecture-patterns.html">
+                                                Cloud Architecture Patterns
+                                            </a>
+                                        </h4>
+                                        <div class="related-meta">
+                                            <span class="duration">52 min</span>
+                                            <span class="views">1.8K views</span>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        
+                        <!-- Newsletter Signup -->
+                        <div class="sidebar-section newsletter-signup">
+                            <h3 class="sidebar-heading">Stay Updated</h3>
+                            <p class="newsletter-desc">Get notified when new episodes are released.</p>
+                            <form class="newsletter-form">
+                                <input type="email" 
+                                       placeholder="Your email address" 
+                                       class="newsletter-input"
+                                       aria-label="Email address">
+                                <button type="submit" class="newsletter-btn">Subscribe</button>
+                            </form>
+                        </div>
+                        
+                    </aside>
+                </div>
+            </div>
+        </section>
+        
+        <!-- More Episodes -->
+        <section class="more-episodes" aria-labelledby="more-episodes-title">
+            <div class="container">
+                <h2 id="more-episodes-title" class="section-title">More Episodes You Might Like</h2>
+                
+                <div class="episodes-grid">
+                    <!-- Additional episode cards would be loaded here -->
+                    <div class="loading-more">
+                        <button class="load-more-episodes-btn">Load More Episodes</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer role="contentinfo" class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section brand-section">
+                    <div class="footer-brand">
+                        <div class="footer-logo logo placeholder" alt="Surrey User Group"></div>
+                        <span class="footer-title">Surrey User Group</span>
+                    </div>
+                    <p class="footer-description">
+                        Creating blockbuster podcast experiences for developers worldwide.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../podcasts.html">All Podcasts</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/video-player.js" defer></script>
+    <script>
+        // Theme initialization
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+        
+        // Episode page specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize video player enhancements
+            if (window.VideoPlayerEnhancer) {
+                window.videoPlayer = new VideoPlayerEnhancer('.episode-video');
+            }
+            
+            // Initialize episode interactions
+            if (window.EpisodeInteractions) {
+                window.episodeInteractions = new EpisodeInteractions();
+            }
+        });
+    </script>
+</body>
+</html>
